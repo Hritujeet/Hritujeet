@@ -20,6 +20,5 @@ I'm actively looking for opportunities to collaborate on interesting projects on
 You can reach me through the following channels:
 
 1.  **Email:** [sharmahritujeet@gmail.com](mailto:sharmahritujeet@gmail.com)
-2.  **Twitter (X):** [https://x.com/HritujeetS93526](https://x.com/HritujeetS93526?t=Ol0Z958xHE3AxtVhOVkBmQ&s=09)
 
 Feel free to connect! I'm excited about the possibilities of learning and building together.
